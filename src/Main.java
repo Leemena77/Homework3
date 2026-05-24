@@ -30,7 +30,7 @@ public class Main {
         long m = 987678965549L;
         double g = 2.786;
         int s = 569;
-        short x = -169;
+        short x = -159;
         long h = 27897L;
         byte q = 67;
         System.out.println("Значение переменной l с типом float равно " + l);
